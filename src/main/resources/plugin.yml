@@ -1,0 +1,6 @@
+name: SkeletonKing
+version: '1.0.0'
+main: me.theotherant.skeletonKing.SkeletonKing
+api-version: '1.21'
+description: Summons a powerful skeleton boss when placing a skeleton head on bone blocks.
+author: theotherant
